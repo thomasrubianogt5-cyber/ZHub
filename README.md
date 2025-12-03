@@ -1,2 +1,0 @@
-# ZHub
-ZHub Roblox Exploit
